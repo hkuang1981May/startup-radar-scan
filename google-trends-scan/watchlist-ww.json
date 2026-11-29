@@ -1,0 +1,62 @@
+{
+  "_comment": "ONE-OFF worldwide run config (2026-11-29). Daily job keeps using watchlist.json.",
+  "geos": [
+    "US",
+    "CA",
+    "GB",
+    "DE",
+    "FR",
+    "NL",
+    "SE"
+  ],
+  "anchor_geo": "US",
+  "timeframe": "today 3-m",
+  "sleep_seconds": [
+    8,
+    14
+  ],
+  "mover_threshold_pct": 15,
+  "max_geo_compare_terms": 12,
+  "groups": {
+    "video": [
+      "capcut",
+      "capcut alternative",
+      "video editor",
+      "ai video editor",
+      "ai video generator",
+      "opus clip",
+      "instagram edits",
+      "captions app",
+      "subtitle generator",
+      "davinci resolve",
+      "premiere pro",
+      "faceless video",
+      "talking head video",
+      "short form video",
+      "reels editor",
+      "tiktok editor",
+      "text to video",
+      "image to video",
+      "video captions",
+      "auto captions"
+    ],
+    "software": [
+      "invoice generator",
+      "appointment scheduling app",
+      "crm for small business",
+      "ai agent",
+      "website builder",
+      "project management software",
+      "email marketing platform",
+      "inventory management system",
+      "customer support chatbot",
+      "time tracking app",
+      "social media scheduler",
+      "contract management software",
+      "data visualization tool",
+      "online booking system",
+      "workflow automation platform",
+      "notion alternative"
+    ]
+  }
+}

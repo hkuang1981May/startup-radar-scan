@@ -1,0 +1,115 @@
+{
+  "_comment": "Edit freely. geos: Google Trends geo codes; US, CA, and Europe (GB, DE, FR, NL, SE). Asia intentionally excluded (Hangyu confirmed 2026-11-29: keep US/CA/EU, do not switch to US+CN). groups.video = video/editor terms; groups.software = broader software, AI tools, and productivity. Software seed terms proposed by local Qwen (qwen3.8-27b-64k) on 2026-11-29; AI tools / extra video / productivity additions also by local Qwen the same day.",
+  "geos": [
+    "US",
+    "CA",
+    "GB",
+    "DE",
+    "FR",
+    "NL",
+    "SE"
+  ],
+  "anchor_geo": "US",
+  "timeframe": "today 3-m",
+  "sleep_seconds": [
+    4,
+    8
+  ],
+  "mover_threshold_pct": 15,
+  "max_geo_compare_terms": 12,
+  "groups": {
+    "video": [
+      "capcut",
+      "capcut alternative",
+      "video editor",
+      "ai video editor",
+      "ai video generator",
+      "opus clip",
+      "instagram edits",
+      "captions app",
+      "subtitle generator",
+      "davinci resolve",
+      "premiere pro",
+      "faceless video",
+      "talking head video",
+      "short form video",
+      "reels editor",
+      "tiktok editor",
+      "text to video",
+      "image to video",
+      "video captions",
+      "auto captions",
+      "video upscaler",
+      "screen recorder",
+      "video compressor",
+      "youtube thumbnail maker",
+      "green screen app"
+    ],
+    "software": [
+      "invoice generator",
+      "appointment scheduling app",
+      "crm for small business",
+      "ai agent",
+      "website builder",
+      "project management software",
+      "email marketing platform",
+      "inventory management system",
+      "customer support chatbot",
+      "time tracking app",
+      "social media scheduler",
+      "contract management software",
+      "data visualization tool",
+      "online booking system",
+      "workflow automation platform",
+      "notion alternative",
+      "ai writing assistant",
+      "ai image generator",
+      "ai chatbot builder",
+      "ai voice changer",
+      "ai resume builder",
+      "ai meeting notes",
+      "ai code generator",
+      "ai email writer",
+      "password manager",
+      "file organizer",
+      "digital signature",
+      "expense tracker",
+      "habit tracker",
+      "note taking app",
+      "task manager"
+    ]
+  },
+  "_added_2026-11-29": {
+    "model": "qwen3.8-27b-64k:latest",
+    "video": [
+      "video upscaler",
+      "screen recorder",
+      "video compressor",
+      "youtube thumbnail maker",
+      "green screen app"
+    ],
+    "ai_tools": [
+      "ai writing assistant",
+      "ai image generator",
+      "ai chatbot builder",
+      "ai voice changer",
+      "ai resume builder",
+      "ai meeting notes",
+      "ai code generator",
+      "ai email writer"
+    ],
+    "productivity": [
+      "password manager",
+      "file organizer",
+      "digital signature",
+      "expense tracker",
+      "habit tracker",
+      "note taking app",
+      "task manager"
+    ],
+    "dropped": [
+      "video watermark remover",
+      "invoice template"
+    ]
+  }
+}
